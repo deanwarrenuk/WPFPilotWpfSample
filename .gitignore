@@ -1,0 +1,80 @@
+*
+!**/
+.vs/
+bin/
+obj/
+
+# Solution / project files
+!*.sln
+!*.csproj
+!*.vbproj
+!*.fsproj
+!*.proj
+!*.filters
+
+# Common MSBuild extras
+!*.props
+!*.targets
+!Directory.Build.props
+!Directory.Build.targets
+!global.json
+!NuGet.config
+!*.config
+
+# Source code
+!*.cs
+!*.xaml
+!*.cshtml
+!*.razor
+!*.fs
+!*.vb
+
+# Resources / content
+!*.resx
+!*.resources
+!*.ico
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+!*.bmp
+!*.svg
+!*.ttf
+!*.otf
+!*.woff
+!*.woff2
+!*.mp3
+!*.wav
+!*.mp4
+
+# Text / docs
+!*.md
+!*.txt
+!*.rst
+!*.yml
+!*.yaml
+!*.json
+!*.xml
+!*.csv
+
+# Scripts
+!*.ps1
+!*.psm1
+!*.sh
+!*.cmd
+!*.bat
+
+# Tooling / editor settings
+!.gitignore
+!.gitattributes
+!.editorconfig
+!*.ruleset
+!*.editorconfig
+!*.sln.DotSettings
+!*.runsettings
+
+# Common folders
+!src/**/*
+!tests/**/*
+!build/**/*
+!docs/**/*
